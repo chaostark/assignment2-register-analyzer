@@ -18,7 +18,7 @@ There is 16 general-purpose registers: RAX, RBX, RCX, RDX, RSI, RDI, RBP, RSP an
 Register sizes:
 
 | 64-bit | 32-bit | 16-bit | High byte (bits 8–15) | Low byte (bits 0–7) |
-
+| --- | --- | --- | --- | --- |
 | RAX | EAX | AX | AH | AL |
 | RBX | EBX | BX | BH | BL |
 | RCX | ECX | CX | CH | CL |
@@ -27,7 +27,7 @@ Register sizes:
 Special-purpose registers
 
 | Register | Purpose |
-
+| --- | --- |
 | RIP | Instruction Pointer |
 | RFLAGS | Processor Flags |
 | RSP | Stack Pointer |
