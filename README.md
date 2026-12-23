@@ -40,12 +40,12 @@ Special-purpose registers
 
 ### Screenshots
 
-!(docs/screenshots/1-first.png)
-!(docs/screenshots/2-al-dx.png)
-!(docs/screenshots/3-rax-first.png)
-!(docs/screenshots/4-after-al.png)
-!(docs/screenshots/5-after-ax.png)
-!(docs/screenshots/6-after-eax.png)
+![](docs/screenshots/1-first.png)
+![](docs/screenshots/2-al-dx.png)
+![](docs/screenshots/3-rax-first.png)
+![](docs/screenshots/4-after-al.png)
+![](docs/screenshots/5-after-ax.png)
+![](docs/screenshots/6-after-eax.png)
 
 ## C. Addressing Modes
 
@@ -71,8 +71,8 @@ General formula: base + index * scale + displacement
 
 ### Screenshots
 
-![Register and immediate operands](docs/screenshots/7-register-immediate.png)
-![Values read from the array, shown in memory](docs/screenshots/8-memory.png)
+![](docs/screenshots/7-register-immediate.png)
+![](docs/screenshots/8-memory.png)
 
 ## D. Processor Flags
 
@@ -90,9 +90,9 @@ General formula: base + index * scale + displacement
 
 ### Screenshots
 
-!(docs/screenshots/9-zero-flag.png)
-!(docs/screenshots/10-carry-flag.png)
-!(docs/screenshots/11-overflow-flag.png)
+![](docs/screenshots/9-zero-flag.png)
+![](docs/screenshots/10-carry-flag.png)
+![](docs/screenshots/11-overflow-flag.png)
 
 ## E. Bitwise Operations
 
@@ -105,10 +105,10 @@ General formula: base + index * scale + displacement
 
 ### Screenshots
 
-!(docs/screenshots/12-and.png)
-!(docs/screenshots/13-or.png)
-!(docs/screenshots/14-xor.png)
-!(docs/screenshots/15-not.png)
+![](docs/screenshots/12-and.png)
+![](docs/screenshots/13-or.png)
+![](docs/screenshots/14-xor.png)
+v(docs/screenshots/15-not.png)
 
 ## F. Instructions to Compile and Run
 
